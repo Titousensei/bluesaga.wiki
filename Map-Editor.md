@@ -1,0 +1,75 @@
+# INTRODUCTION 
+
+With the map editor for BlueSaga, you can design new islands and dungeons, and send the map to a server admin to integrate in their world.
+
+First, you need to install **Java 8** (JRE or JDK) to run the editor: <https://java.com/download/>
+
+To start the editor, simply double-click **run** (or **run.jar**) in the project directory you want to edit. An example is provided with a simple map: *project_example*.
+
+To start a new map:
+
+1. make a copy of an existing project directory and give it a new name. The directory named *project_example* can be used to make such a copy. For example: *project_scary_dungeon*. The new name does not have to start with *project_*, but it must be in the same directory as the _JARS_ directory.
+1. delete the file *mapDB.db* in this new directory if you want to start with an empty map.
+1. double-click on **run** (or **run.jar**) in this new directory.
+1. the editor window should open: start editing
+
+The maps you make can be integrated to any server. You should contact a server admin to know if they might me interested to include your maps in their world. When you think your project is finished, just send the file *mapDB.db* from your project directory to the admin. Please note that they might have to modify your maps for proper integration.
+
+# HOW TO USE THE EDITOR
+
+### Basic Navigation
+
+To exit the editor, close the window or use **F12**. The map is always saved, so you can exit at any time.
+
+To unselect anything, close menus and go back to the default Brush mode, press **Esc**.
+
+To view the mini-map and jump to locations, press **F4**.
+
+The world is made of layers. The layers from 0 to 9 are intended to be outdoor and will have the cosmic background. Layers 10 and above are for very high locations and will have the clouds background. Layers below 0 are indoor and underground locations and will have a black background.
+
+You can change layer with **PgUp** and **PgDown** (**fn-Up**, **fn-Down** on Mac), and you can move in the layer with the **arrow keys** or **WASD**.
+
+### Painting Maps
+
+To make a map, you place tiles with the Brush mode. First select a tile in the **(B)**ackground tiles menu, then use the mouse to paint this tile. To paint faster, you can change the brush size with the keys **1** and **2**. To delete tiles, select the big X tile, or press **Delete** in brush mode.
+
+**Right-click** on an empty tile to select it and make copies easily.
+
+The **(F)**ix Edges mode is enabled by default, so if you select a tile marked *F* with a large brush, the editor will attempt to draw edge tiles around your brush and connect them with existing edges. This feature is not perfect and you might have to manually fix some corners.
+
+### Populating the Map
+
+To place objects and NPCs, select the **(O)**bjects menu or the **(M)**onster menu. To delete objects or NPCs, select the big X tile, or press **Delete** in brush mode.
+
+Just like for tiles, you can **right-click** on an object or on an NPC to select it and make copies. NPCs can be set to spawn only at night or during the day with the key **N**.
+
+Some tiles and objects will automatically be passable or impassable. To change that, use the **(P)**assable tool.
+
+You can hide the impassable red shade with **F1**, and make the objects transparent with **F2**.
+
+### Triggers
+
+To place a Door, press **R** for Door mode, then **click** on the door location (blue frame), and finally **click** on the door's destination (cyan attribute). Once doors are placed, you can easily move to the destination, or move to a door from its destination with **right-click**. To change a door's destination, simply **click** on an exiting door in Door mode.
+
+To place traps, place one of the trap objects on the map (red frame). Then **right-click** on it or on one of its triggers to switch to trigger mode and place more triggers (orange frame) for this trap.
+
+Finally, you can place Area **(E)**ffects (pink frame), which when crossed will show a banner with the name of the area, change the particles and music for the area. There's currently no editor to create and modify area effects. This will probably be edited by the admin for integration.
+
+To clear any tile's attribute (area effect, door, destination, trigger), press **Delete** and **click** on what you want to clear.
+
+# EDITING TIPS
+
+Make sure all the borders of your ocean and buildings are properly connected and impassable, including diagonals.
+
+When drawing indoor rooms in the same layer, give enough space between them so that you cannot see one from another one.
+
+If you place a door tile or a ground hole, they will show as a white pixel on the player's mini map. To have secret doors, use plain ground or wall tiles instead.
+
+Player characters can move in through impassable tiles if the diagonal tile is passable. This can be used to make clever exploration mazes between trees, rocks bushes, etc.
+
+# F.A.Q.
+
+- **Creating quests:** It's in progress, not ready yet. I'm working on quest definitions that will allow you to submit new quests in a manner easy to integrate with a world.
+- **Bugs in the editor:** they happen. Sometimes you can work around them, sometimes they are blocking you. Go to https://github.com/Titousensei/bluesaga/issues and create a New issue. Explain *in detail* how to reproduce the problem, what you think should happen and what actually happens. Include which OS you're using (Windows, Mac, Linux) and the version of the editor.
+- **Typos and bugs in the this documentation:** you can edit this documentation directly and fix it.
+- **New features for the editor:** the editor is a work in progress. Some features might help you work faster, or do things you can't do at all in the current version. Go to https://github.com/Titousensei/bluesaga/issues and create a New issue. Explain in detail the new feature you would like to have: what new functionality does it provide? When should it be used? Why is it a good thing to have?
