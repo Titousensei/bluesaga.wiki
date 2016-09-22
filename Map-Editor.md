@@ -35,7 +35,7 @@ To make a map, you place tiles with the Brush mode. First select a tile in the *
 
 **Right-click** on an empty tile to select it and make copies easily.
 
-The **(F)**ix Edges mode is enabled by default, so if you select a tile marked *F* with a large brush, the editor will attempt to draw edge tiles around your brush and connect them with existing edges. This feature is not perfect and you might have to manually fix some corners.
+The **(F)**ix Edges mode is enabled by default, so if you select a tile marked *F* with a large brush, the editor will attempt to draw edge tiles around your brush and connect them with existing edges. This feature is not perfect and you might have to manually fix some corners. If the brush size is 1, you will be in _snake mode_ where the editor will try to pick the right tile to complete the edge from the tiles above, below, left and right. Clicking several times in _snake mode_ will cycle through possible tiles to complete the edge.
 
 ### Populating the Map
 
