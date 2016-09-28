@@ -6,14 +6,21 @@ First, you need to install **Java 8** (JRE or JDK) to run the editor: <https://j
 
 To start the editor, simply double-click **run** (or **run.jar**) in the project directory you want to edit. An example is provided with a simple map: *project_example*.
 
-To start a new map:
+**To start a new map:**
 
 1. make a copy of an existing project directory and give it a new name. The directory named *project_example* can be used to make such a copy. For example: *project_scary_dungeon*. The new name does not have to start with *project_*, but it must be in the same directory as the _JARS_ directory.
 1. delete the file *mapDB.db* in this new directory if you want to start with an empty map.
 1. double-click on **run** (or **run.jar**) in this new directory.
-1. the editor window should open: start editing
+1. the editor window should open: start editing.
 
 The maps you make can be integrated to any server. You should contact a server admin to know if they might me interested to include your maps in their world. When you think your project is finished, just send the file *mapDB.db* from your project directory to the admin. Please note that they might have to modify your maps for proper integration.
+
+**To Upgrade The Editor:** 
+
+1. Extract the zip file in different directory.
+1. copy all your project directories to the new editor.
+1. copy **run.jar** from *project_example* to replace the one in each of your project directories.
+1. you can delete the old version of the editor.
 
 # HOW TO USE THE EDITOR
 
