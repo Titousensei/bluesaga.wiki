@@ -78,7 +78,6 @@ Player characters can move in through impassable tiles if the diagonal tile is p
 
 # F.A.Q.
 
-- **Creating quests:** It's in progress, not ready yet. I'm working on quest definitions that will allow you to submit new quests in a manner easy to integrate with a world.
 - **Bugs in the editor:** they happen. Sometimes you can work around them, sometimes they are blocking you. Go to https://github.com/Titousensei/bluesaga/issues and create a New issue. Explain *in detail* how to reproduce the problem, what you think should happen and what actually happens. Include which OS you're using (Windows, Mac, Linux) and the version of the editor.
 - **Typos and bugs in the this documentation:** you can edit this documentation directly and fix it.
 - **New features for the editor:** the editor is a work in progress. Some features might help you work faster, or do things you can't do at all in the current version. Go to https://github.com/Titousensei/bluesaga/issues and create a New issue. Explain in detail the new feature you would like to have: what new functionality does it provide? When should it be used? Why is it a good thing to have?
