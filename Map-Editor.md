@@ -44,6 +44,8 @@ To make a map, you place tiles with the Brush mode. First select a tile in the *
 
 The **(F)**ix Edges mode is enabled by default, so if you select a tile marked *F* with a large brush, the editor will attempt to draw edge tiles around your brush and connect them with existing edges. This feature is not perfect and you might have to manually fix some corners. If the brush size is 1, you will be in _snake mode_ where the editor will try to pick the right tile to complete the edge from the tiles above, below, left and right. Clicking several times in _snake mode_ will cycle through possible tiles to complete the edge.
 
+To quickly make caves and dungeons, view the mini-map and create a random cave with **F5**, then place the dungeon on the mini-map.
+
 ### Populating the Map
 
 To place objects and NPCs, select the **(O)**bjects menu or the **(M)**onster menu. To delete objects or NPCs, select the big X tile, or press **Delete** in brush mode.
@@ -56,7 +58,7 @@ You can hide the impassable red shade with **F1**, and make the objects transpar
 
 ### Triggers
 
-To place a Door, press **R** for Door mode, then **click** on the door location (blue frame), and finally **click** on the door's destination (cyan attribute). Once doors are placed, you can easily move to the destination, or move to a door from its destination with **right-click**. To change a door's destination, simply **click** on an exiting door in Door mode.
+To place a Door, press **R** for Door mode, then **click** on the door location (blue frame), and finally **click** on the door's destination (cyan attribute). Once doors are placed, you can easily move to the destination, or move to a door from its destination with **right-click**. To change a door's destination, simply **click** on an exiting door in Door mode. To lock a door with a key, press **K** in Door mode and enter the key ID.
 
 To place traps, place one of the trap objects on the map (red frame). Then **right-click** on it or on one of its triggers to switch to trigger mode and place more triggers (orange frame) for this trap.
 
