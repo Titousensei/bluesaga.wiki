@@ -66,6 +66,15 @@ Finally, you can place Area **(E)**ffects (pink frame), which when crossed will 
 
 To clear any tile's attribute (area effect, door, destination, trigger), press **Delete** and **click** on what you want to clear.
 
+### Aggro Types
+
+- practice target: do not move, do not attack or defend but can be attacked
+- mov: move randomly but do not follow or attack. Will defend if attacked.
+- mov+aggro: follow and attack targets
+- npc w/dialog: do not move, do not attack and cannot be attacked, show dialog bubble
+- follow: move toward target but do not attack or defend. (chicken, puppy)
+- guardian: special case, do not use
+
 # EDITING TIPS
 
 Make sure all the borders of your ocean and buildings are properly connected and impassable, including diagonals.
