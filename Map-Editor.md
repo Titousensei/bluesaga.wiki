@@ -46,7 +46,7 @@ To quickly make caves and dungeons, view the mini-map and create a random cave w
 
 ### Populating the Map
 
-To place objects and NPCs, select the (O)bjects menu or the (M)onster menu. To delete objects or NPCs, select the big X tile, or press **Delete** in brush mode.
+To place objects and NPCs, select the **(O)bjects** menu or the **(M)onster** menu. To delete objects or NPCs, select the big X tile, or press **Delete** in brush mode.
 
 Just like for tiles, you can **right-click** on an object or on an NPC to select it and make copies. NPCs can be set to spawn only at night or during the day with the key **N**.
 
