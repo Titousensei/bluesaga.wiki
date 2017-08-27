@@ -36,11 +36,11 @@ You can change layer with **PgUp** and **PgDown** (**fn-Up**, **fn-Down** on Mac
 
 ### Painting Maps
 
-To make a map, you place tiles with the Brush mode. First select a tile in the (B)ackground tiles menu, then use the mouse to paint this tile. To paint faster, you can change the brush size with the keys **1** and **2**. To delete tiles, select the big X tile, or press **Delete** in brush mode.
+To make a map, you place tiles with the Brush mode. First select a tile in the **(B)ackground** tiles menu, then use the mouse to paint this tile. To paint faster, you can change the brush size with the keys **1** and **2**. To delete tiles, select the big X tile, or press **Delete** in brush mode.
 
 **Right-click** on an empty tile to select it and make copies easily.
 
-The (F)ix Edges mode is enabled by default, so if you select a tile marked *F* with a large brush, the editor will attempt to draw edge tiles around your brush and connect them with existing edges. This feature is not perfect and you might have to manually fix some corners. If the brush size is 1, you will be in _snake mode_ where the editor will try to pick the right tile to complete the edge from the tiles above, below, left and right. Clicking several times in _snake mode_ will cycle through possible tiles to complete the edge.
+The **(F)ix Edges** mode is enabled by default, so if you select a tile marked *F* with a large brush, the editor will attempt to draw edge tiles around your brush and connect them with existing edges. This feature is not perfect and you might have to manually fix some corners. If the brush size is 1, you will be in _snake mode_ where the editor will try to pick the right tile to complete the edge from the tiles above, below, left and right. Clicking several times in _snake mode_ will cycle through possible tiles to complete the edge.
 
 To quickly make caves and dungeons, view the mini-map and create a random cave with **F5**, then place the dungeon on the mini-map.
 
@@ -50,7 +50,7 @@ To place objects and NPCs, select the (O)bjects menu or the (M)onster menu. To d
 
 Just like for tiles, you can **right-click** on an object or on an NPC to select it and make copies. NPCs can be set to spawn only at night or during the day with the key **N**.
 
-Some tiles and objects will automatically be passable or impassable. To change that, use the (P)assable tool.
+Some tiles and objects will automatically be passable or impassable. To change that, use the **(P)assable** tool.
 
 You can hide the impassable red shade with **F1**, and make the objects transparent with **F2**.
 
@@ -60,7 +60,7 @@ To place a Door, press **R** for Door mode, then **click** on the door location 
 
 To place traps, place one of the trap objects on the map (red frame). Then **right-click** on it or on one of its triggers to switch to trigger mode and place more triggers (orange frame) for this trap.
 
-Finally, you can place Area (E)ffects (pink frame), which when crossed will show a banner with the name of the area, change the particles and music for the area. There's currently no editor to create and modify area effects. This will probably be edited by the admin for integration.
+Finally, you can place **Area (E)ffects** (pink frame), which when crossed will show a banner with the name of the area, change the particles and music for the area. There's currently no editor to create and modify area effects. This will probably be edited by the admin for integration.
 
 To clear any tile's attribute (area effect, door, destination, trigger), press **Delete** and **click** on what you want to clear.
 
