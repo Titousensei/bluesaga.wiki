@@ -18,9 +18,7 @@ The maps you make can be integrated to any server. You should contact a server a
 **To Upgrade The Editor:** 
 
 1. Extract the zip file in different directory.
-1. copy all your project directories to the new editor.
-1. copy **run.jar** from *project_example* to replace the one in each of your project directories.
-1. you can delete the old version of the editor.
+1. replace the file editor.jar in your existing directory.
 
 # HOW TO USE THE EDITOR
 
