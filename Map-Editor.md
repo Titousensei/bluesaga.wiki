@@ -87,6 +87,24 @@ If you place a door tile or a ground hole, they will show as a white pixel on th
 
 Player characters can move in through impassable tiles if the diagonal tile is passable. This can be used to make clever exploration mazes between trees, rocks bushes, etc.
 
+# Config file
+
+In each project there's a configuration file `EditorSettings.cfg`
+
+You can set the following options: 
+
+**windowScale**
+Set the pixel size. Set to 2.0 if you have a high resolution screen and the editor's window is too small.
+Default:
+  windowScale = 1.0
+
+***home coordinates***
+These are the coordinates you go to when pressing **h** for home.
+Default:
+  startX = 5000
+  startY = 9700
+  startZ = 0
+
 # F.A.Q.
 
 - **Bugs in the editor:** they happen. Sometimes you can work around them, sometimes they are blocking you. Go to https://github.com/Titousensei/bluesaga/issues and create a New issue. Explain *in detail* how to reproduce the problem, what you think should happen and what actually happens. Include which OS you're using (Windows, Mac, Linux) and the version of the editor.
