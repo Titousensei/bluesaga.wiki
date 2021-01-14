@@ -51,7 +51,7 @@ You can quickly make caves and dungeons with the random generator:
 - create a random cave with **F5** or **5** for small, **F6** or **6** for medium, **F7** or **7** for large. (You can press again to generate a new random frame until you're like the aspect ratio.)
 - place the cave frame on the mini-map in a valid new location by making sure the new cave does not overlap existing tiles.
 - click on one of the tile type to create the random cave.
-- edit the cave as normal.
+- edit the cave as normal (some borders might need fixing.)
 
 ### Populating the Map
 
