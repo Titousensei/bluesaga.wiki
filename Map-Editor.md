@@ -46,7 +46,12 @@ To make a map, you place tiles with the Brush mode. First select a tile in the *
 
 The **(F)ix Edges** mode is enabled by default, so if you select a tile marked *F* with a large brush, the editor will attempt to draw edge tiles around your brush and connect them with existing edges. This feature is not perfect and you might have to manually fix some corners. If the brush size is 1, you will be in _snake mode_ where the editor will try to pick the right tile to complete the edge from the tiles above, below, left and right. Clicking several times in _snake mode_ will cycle through possible tiles to complete the edge.
 
-To quickly make caves and dungeons, view the mini-map and create a random cave with **F5** or **5**, then place the dungeon on the mini-map.
+You can quickly make caves and dungeons with the random generator:
+- view the mini-map on an underground level (IMPORTANT: -1 or below)
+- create a random cave with **F5** or **5** for small, **F6** or **6** for medium, **F7** or **7** for large. (You can press again to generate a new random frame until you're like the aspect ratio.)
+- place the cave frame on the mini-map in a valid new location by making sure the new cave does not overlap existing tiles.
+- click on one of the tile type to create the random cave.
+- edit the cave as normal.
 
 ### Populating the Map
 
