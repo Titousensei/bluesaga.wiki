@@ -22,37 +22,41 @@ The maps you make can be integrated to any server. You should contact a server a
 
 # HOW TO USE THE EDITOR
 
+Note: starting with v1.8, some functions have new keys to be usable on laptops.
+
 ### Basic Navigation
 
-To exit the editor, close the window or use **F12**. The map is always saved, so you can exit at any time.
+To exit the editor, close the window or use **F12** or **^Q** (Ctrl+Q). The map is always saved, so you can exit at any time.
 
-To unselect anything, close menus and go back to the default Brush mode, press **Esc**.
+To unselect anything, close menus and go back to the default Brush mode, press **Esc** or **Z**.
 
-To view the mini-map and jump to locations, press **F4**.
+To view the mini-map and jump to locations, press **F4** or **4**.
 
 The world is made of layers. The layers from 0 to 9 are intended to be outdoor and will have the cosmic background. Layers 10 and above are for very high locations and will have the clouds background. Layers below 0 are indoor and underground locations and will have a black background.
 
-You can change layer with **PgUp** and **PgDown** (**fn-Up**, **fn-Down** on Mac), and you can move in the layer with the **arrow keys** or **WASD**.
+You can change layer with **PgUp** and **PgDown** (**fn-Up**, **fn-Down** on Mac) or **E** and **Q**, and you can move in the layer with the **arrow keys** or **WASD**.
 
 ### Painting Maps
 
-To make a map, you place tiles with the Brush mode. First select a tile in the **(B)ackground** tiles menu, then use the mouse to paint this tile. To paint faster, you can change the brush size with the keys **1** and **2**. To delete tiles, select the big X tile, or press **Delete** in brush mode.
+To make a map, you place tiles with the Brush mode. First select a tile in the **(B)ackground** tiles menu, then use the mouse to paint this tile. To paint faster, you can change the brush size with the keys **[** and **]** (v1.7: **1** and **2**). To delete tiles, select the big X tile, or press **Delete** or **Backspace** in brush mode.
 
-**Right-click** on an empty tile to select it and make copies easily.
+**Right-click** on an empty tile to select it and make copies easily, or press **Enter** or **Return**.
+
+**Left-click** to paint the tile or place an item, or press **Space**.
 
 The **(F)ix Edges** mode is enabled by default, so if you select a tile marked *F* with a large brush, the editor will attempt to draw edge tiles around your brush and connect them with existing edges. This feature is not perfect and you might have to manually fix some corners. If the brush size is 1, you will be in _snake mode_ where the editor will try to pick the right tile to complete the edge from the tiles above, below, left and right. Clicking several times in _snake mode_ will cycle through possible tiles to complete the edge.
 
-To quickly make caves and dungeons, view the mini-map and create a random cave with **F5**, then place the dungeon on the mini-map.
+To quickly make caves and dungeons, view the mini-map and create a random cave with **F5** or **5**, then place the dungeon on the mini-map.
 
 ### Populating the Map
 
-To place objects and NPCs, select the **(O)bjects** menu or the **(M)onster** menu. To delete objects or NPCs, select the big X tile, or press **Delete** in brush mode.
+To place objects and NPCs, select the **(O)bjects** menu or the **(M)onster** menu. To delete objects or NPCs, select the big X tile, or press **Delete** or **Backspace** in brush mode.
 
-Just like for tiles, you can **right-click** on an object or on an NPC to select it and make copies. NPCs can be set to spawn only at night or during the day with the key **N**.
+Just like for tiles, you can **right-click** or press **Enter** on an object or on an NPC to select it and make copies. NPCs can be set to spawn only at night or during the day with the key **N**.
 
 Some tiles and objects will automatically be passable or impassable. To change that, use the **(P)assable** tool.
 
-You can hide the impassable red shade with **F1**, and make the objects transparent with **F2**.
+You can hide the impassable red shade with **F1** or **1**, and make the objects transparent with **F2** or **2**.
 
 ### Triggers
 
