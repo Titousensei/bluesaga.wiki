@@ -96,14 +96,14 @@ You can set the following options:
 **windowScale**
 Set the pixel size. Set to 2.0 if you have a high resolution screen and the editor's window is too small.
 Default:
-  windowScale = 1.0
+>  `windowScale = 1.0`
 
-***home coordinates***
+**home coordinates**
 These are the coordinates you go to when pressing **h** for home.
 Default:
-  startX = 5000
-  startY = 9700
-  startZ = 0
+>   `startX = 5000`
+>   `startY = 9700`
+>   `startZ = 0`
 
 # F.A.Q.
 
