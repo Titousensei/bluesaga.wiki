@@ -18,7 +18,7 @@ The maps you make can be integrated to any server. You should contact a server a
 **To Upgrade The Editor:** 
 
 1. Extract the zip file in different directory.
-1. replace the file editor.jar in your existing directory.
+1. replace the file `editor.jar` in your existing directory.
 
 # HOW TO USE THE EDITOR
 
@@ -36,9 +36,11 @@ The world is made of layers. The layers from 0 to 9 are intended to be outdoor a
 
 You can change layer with **PgUp** and **PgDown** (**fn-Up**, **fn-Down** on Mac) or **E** and **Q**, and you can move in the layer with the **arrow keys** or **WASD**.
 
+The editor will start at your last position during the previous session. The **home** or **h** key will bring you back to the home coordinates set in `EditorSettings.cfg`. You can bookmark your current position as you new home with **^h** (ctrl+h).
+
 ### Painting Maps
 
-To make a map, you place tiles with the Brush mode. First select a tile in the **(B)ackground** tiles menu, then use the mouse to paint this tile. To paint faster, you can change the brush size with the keys **[** and **]** (v1.7: **1** and **2**). To delete tiles, select the big X tile, or press **Delete** or **Backspace** in brush mode.
+To make a map, you place tiles with the Brush mode. First select a tile in the **(B)ackground** tiles menu, then use the mouse to paint this tile. To paint faster, you can change the brush size with the keys **-** and **+**, or **[** and **]** (v1.7: **1** and **2**). To delete tiles, select the big X tile, or press **Delete** or **Backspace** in brush mode.
 
 **Right-click** on an empty tile to select it and make copies easily, or press **Enter** or **Return**.
 
